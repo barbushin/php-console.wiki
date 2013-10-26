@@ -46,16 +46,16 @@ if (match) {
 ### 2. Edit `run-editor.js` with actual path & arguments to your editor.
 ### 3. `run-editor.js` must be saved in path where it will be never deleted!
 ### 4. Create `editor.reg` - system Registry file that will register new protocol handler.
-```
-REGEDIT4
 
-[HKEY_CLASSES_ROOT\editor]
-@="URL:editor Protocol"
-"URL Protocol"=""
+	REGEDIT4
 
-[HKEY_CLASSES_ROOT\editor\shell\open\command]
-@="wscript \"C:\\path\\to\\run-editor.js\" \"%1\""
-```
+	[HKEY_CLASSES_ROOT\editor]
+	@="URL:editor Protocol"
+	"URL Protocol"=""
+
+	[HKEY_CLASSES_ROOT\editor\shell\open\command]
+	@="wscript \"C:\\path\\to\\run-editor.js\" \"%1\""
+
 
 ### 5. Edit `editor.reg` with actual path to `run-editor.js`.
 ### 6. Execute `editor.reg` as Administrator.
