@@ -94,7 +94,7 @@ and insert following code:
 
 *If you use Netbeans (or another IDE) not installed from repository, its binary probably won't be in $PATH. This can be fixed very easily, just make a symlink to IDE's executable in ~/bin directory.*
 
-## Register “editor://” protocol in Linux
+## Register `editor://` protocol in Linux
 
 ### KDE 4
 
