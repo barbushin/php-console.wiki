@@ -145,4 +145,5 @@ To test if your system was configured properly use this shared [test util](http:
 * If you can help to optimize this instructions, or add something, please contact barbushin@gmail.com
 
 ***
-This article is based on Jan Dolecek's post http://pla.nette.org/en/how-open-files-in-ide-from-debugger
+This article is 99% based on Jan Dolecek's post http://pla.nette.org/en/how-open-files-in-ide-from-debugger
+Thank you, Jan, for your post!
