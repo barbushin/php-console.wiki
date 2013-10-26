@@ -11,7 +11,7 @@ To let it works you will need to register new protocol handler in your OS, that 
 ## Windows
 
 ### 1. Create `run-editor.js` - protocol `editor://` handler in form of a batch file.</h4>
-{{{
+```
 // PhpStorm
 var editor = '"c:\\Program Files (x86)\\JetBrains\\PhpStorm 6.0.3\\bin\\PhpStorm.exe" --line %line% "%file%"';
 
@@ -41,12 +41,12 @@ if (match) {
     var shell = new ActiveXObject("WScript.Shell");
     shell.Exec(command.replace(/\\/g, '\\\\'));
 }
-}}}
+```
 
 ### 2. Edit `run-editor.js` with actual path & arguments to your editor.
 ### 3. `run-editor.js` must be saved in path where it will be never deleted!
 ### 4. Create `editor.reg` - system Registry file that will register new protocol handler.
-{{{
+```
 REGEDIT4
 
 [HKEY_CLASSES_ROOT\editor]
@@ -55,7 +55,7 @@ REGEDIT4
 
 [HKEY_CLASSES_ROOT\editor\shell\open\command]
 @="wscript \"C:\\path\\to\\run-editor.js\" \"%1\""
-}}}
+```
 
 ### 5. Edit `editor.reg` with actual path to `run-editor.js`.
 ### 6. Execute `editor.reg` as Administrator.
