@@ -127,7 +127,7 @@ For Vim or another CLI tool also add:
 
 ### Mac OS X
 
-f you use **TextMate** editor, or another supporting special URL, just configure it in $editor variable. You can use substitutions `%file` and `%line`:
+If you use **TextMate** editor, or another supporting special URL, just configure it in $editor variable. You can use substitutions `%file` and `%line`:
 
 	// TextMate
 	Debug::$editor = 'txmt://open/?url=file://%file&line=%line';
