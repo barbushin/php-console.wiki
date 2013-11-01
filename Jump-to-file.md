@@ -2,7 +2,7 @@
 
 There is a feature in PHP Console called <strong>Jump to File</strong>. It allows you to open error/exception file line right in your text editor or IDE just by clicking on source button in error/exception notification popup:
 
-![Error notification with clickable source](http://php-console.com/resources/jump_to_file.png)
+![Error notification with clickable source](http://php-console.com/res/jump_to_file.png)
 
 To let it works you will need to register new protocol handler in your OS, that will bind links like `editor://open/?file=%file&line=%line` to execute editor command line like `"C:\Program Files\PhpStorm\PhpStorm.exe" --line "%line%" "%file%"`.
 
