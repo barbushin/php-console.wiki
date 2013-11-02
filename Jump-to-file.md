@@ -140,7 +140,7 @@ To test if your OS was configured properly use this shared [test util](http://ph
 
 # Configure PHP Console
 
-If your OS is configured properly and [test](http://php-console.com/instance/examples/#test_jump_to_file) works as expected, so now you can enable `Jump to file` in PHP Console options:
+If your OS is configured properly and [test](http://php-console.com/instance/examples/#test_jump_to_file) works as expected, so now you can enable **Jump to file** in PHP Console options:
 
 ![Enable Jump to file in PHP Console options](http://php-console.com/res/jump_to_file_option.png)
 
@@ -151,5 +151,5 @@ If your OS is configured properly and [test](http://php-console.com/instance/exa
 * If you can help to optimize this instructions, or add something, please [report issue](https://github.com/barbushin/php-console/issues/new).
 
 ***
-This article is 99% based on Jan Dolecek's post http://pla.nette.org/en/how-open-files-in-ide-from-debugger
-Thank you, Jan, for your post!
+*This article is 99% based on Jan Dolecek's post http://pla.nette.org/en/how-open-files-in-ide-from-debugger
+Thank you, Jan, for your post!*
