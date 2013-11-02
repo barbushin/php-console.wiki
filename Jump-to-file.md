@@ -138,6 +138,12 @@ If you use **TextMate** editor, or another supporting special URL, just configur
 
 To test if your OS was configured properly use this shared [test util](http://php-console.com/instance/examples/#test_jump_to_file).
 
+# Configure PHP Console
+
+If your OS is configured properly and [test](http://php-console.com/instance/examples/#test_jump_to_file) works as expected, so now you can enable `Jump to file` in PHP Console options.
+
+![Enable Jump to file in PHP Console options](http://php-console.com/res/jump_to_file.png)
+
 ## Troubleshooting
 
 * If it's not all working immediately, don't panic. Try to refresh the page, restart browser or computer. That should help.
