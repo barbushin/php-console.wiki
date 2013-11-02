@@ -136,13 +136,13 @@ If you use **TextMate** editor, or another supporting special URL, just configur
 
 # Test
 
-To test if your system was configured properly use this shared [test util](http://php-console.com/instance/examples/#test_jump_to_file).
+To test if your OS was configured properly use this shared [test util](http://php-console.com/instance/examples/#test_jump_to_file).
 
 ## Troubleshooting
 
 * If it's not all working immediately, don't panic. Try to refresh the page, restart browser or computer. That should help.
 * If there is no instruction for your OS, just try yo Google: "register protocol handler in Ubuntu"
-* If you can help to optimize this instructions, or add something, please contact barbushin@gmail.com
+* If you can help to optimize this instructions, or add something, please [report issue](https://github.com/barbushin/php-console/issues/new).
 
 ***
 This article is 99% based on Jan Dolecek's post http://pla.nette.org/en/how-open-files-in-ide-from-debugger
