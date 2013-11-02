@@ -141,7 +141,7 @@ To test if your OS was configured properly use this shared [test util](http://ph
 ## Troubleshooting
 
 * If it's not all working immediately, don't panic. Try to refresh the page, restart browser or computer. That should help.
-* If there is no instruction for your OS, just try yo Google: "register protocol handler in Ubuntu"
+* If there is no instruction for your OS, just try to google: "register protocol handler in Ubuntu"
 * If you can help to optimize this instructions, or add something, please [report issue](https://github.com/barbushin/php-console/issues/new).
 
 ***
