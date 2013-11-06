@@ -22,6 +22,6 @@ If you have problems with extension, then you should check if there are some Jav
 2. Enable `Developer mode` & click on PHP Console `background.html` link(see [screenshot](http://i.imgur.com/jmBvqBy.png)).
 3. Open `Console` tab (see [screenshot](http://i.imgur.com/GuNAv1B.png)).
 4. If there are some errors, then expand all blocks and copy console data to clipboard.
-5. Attach
+5. Paste console data from clipboard to bug report.
 
 ### Thank you!
