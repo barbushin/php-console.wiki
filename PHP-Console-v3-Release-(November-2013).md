@@ -11,7 +11,11 @@ Since 2 long years of intensive development Google Chrome extension [PHP Console
 * Copy error to clipboard.
 * New [server library](https://github.com/barbushin/php-console/#php-console-server-library).
 
-Try new features on a [live demo page](php-console.com/instance/examples). You will enjoy it :)
+### Overview
+
+* Try new features on a [live demo page](php-console.com/instance/examples). You will enjoy it :)
+* PHP Console extension full [features list and screenshots](https://github.com/barbushin/php-console/wiki/PHP-Console-extension-features).
+* PHP Console server library full [features list](https://github.com/barbushin/php-console/wiki/PHP-Console-server-features).
 
 ### Migration
 
@@ -21,7 +25,7 @@ Try new features on a [live demo page](php-console.com/instance/examples). You w
 
 > But, anyway, if you want to use old version of PHP Console extension compatible with old **PHP < 5.3** server library, you can [install it again](https://groups.google.com/forum/?hl=ru#!forum/php-console-deprecated-version). There will be no conflicts if both extension versions will be installed on your Google Chrome.
 
-### Give a feedback
+### Feedback
 
 * If you have any problems with migration to new version, please [report feedback](https://github.com/barbushin/php-console/wiki/How-to-report-bug-or-feature).
 * If you like new PHP Console version, please [rate it](https://chrome.google.com/webstore/detail/php-console/nfhmhhlpfleoednkpnnnkolmclajemef/reviews) on Google WebStore.
