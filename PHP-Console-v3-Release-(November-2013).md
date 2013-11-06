@@ -19,12 +19,12 @@ Try new features on a [live demo page](php-console.com/instance/examples). You w
 * You can migrate to new server library without any code changes, using `\PhpConsole\OldVersionAdapter`. See [instructions](https://github.com/barbushin/php-console/blob/master/README.md#easy-migrate-from-phpconsole-v1x-to-v3x).
 * New server library is [PSR-0](https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-0.md) and [PSR-3](https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-3-logger-interface.md) compatible, so it requires **PHP > 5.3**.
 
-*But, anyway, if you want to use old version of PHP Console extension compatible with old **PHP < 5.3** server library, you can [install it again](https://groups.google.com/forum/?hl=ru#!forum/php-console-deprecated-version). There will be no conflicts if both extension versions will be installed in your Google Chrome.*
+> But, anyway, if you want to use old version of PHP Console extension compatible with old **PHP < 5.3** server library, you can [install it again](https://groups.google.com/forum/?hl=ru#!forum/php-console-deprecated-version). There will be no conflicts if both extension versions will be installed in your Google Chrome.
 
-### Credits
+### Give a feedback
 
 * If you have any problems with migration to new version, please [report feedback](https://github.com/barbushin/php-console/wiki/How-to-report-bug-or-feature).
 * If you like new PHP Console version, please [rate it](https://chrome.google.com/webstore/detail/php-console/nfhmhhlpfleoednkpnnnkolmclajemef/reviews) on Google WebStore.
 
-### Thank you!
+Thank you!
 
