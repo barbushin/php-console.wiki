@@ -6,10 +6,9 @@ There is a features list of PHP Console [server library](https://github.com/barb
   * SSL only connection mode(optional)
   * Protect connection by list of allowed IP masks
 * Handler
-  * Handle PHP errors(+fatal) and exceptions
+  * Handle PHP errors(+fatal & memory limit) and exceptions
   * Ignore repeated errors
   * Call previously defined errors and exceptions handlers
-  * Handle memory limit fatal error
 * Dumper
   * Dump any type variable
   * Dump protected and private objects properties
