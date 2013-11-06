@@ -1,4 +1,4 @@
-Since 2 long years of intensive development Google Chrome extension [PHP Console](https://chrome.google.com/webstore/detail/php-console/nfhmhhlpfleoednkpnnnkolmclajemef), was updated to new version 3.0! 
+Since 2 long years of intensive development Google Chrome extension [PHP Console](https://chrome.google.com/webstore/detail/php-console/nfhmhhlpfleoednkpnnnkolmclajemef), was updated to new version 3.0!
 
 ### New features
 
@@ -26,4 +26,6 @@ Try new features on a [live demo page](php-console.com/instance/examples). You w
 * If you have any problems with migration to new version, please [report feedback](https://github.com/barbushin/php-console/wiki/How-to-report-bug-or-feature).
 * If you like new PHP Console version, please [rate it](https://chrome.google.com/webstore/detail/php-console/nfhmhhlpfleoednkpnnnkolmclajemef/reviews) on Google WebStore.
 
-[![Bitdeli Badge](https://d2weczhvl823v0.cloudfront.net/barbushin/php-console/trend.png)](https://bitdeli.com/free "Bitdeli Badge")
+### Cheers!
+
+[Views statistics](http://goo.gl/rrZghu)
