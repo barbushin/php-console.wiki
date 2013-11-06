@@ -19,13 +19,14 @@ There is a features list of PHP Console [server library](https://github.com/barb
   * Smart dump callbacks and Closure
   * Detect dump call source & trace
 * Auth
+  * Protect connection by list of allowed IP masks
   * Protect connection by password
-  * Protect auth session with client IP
+  * Auth token is hashed using SHA-256 and depends on client IP
 * Eval provider
   * Execute PHP code in password protected mode only
-  * Every eval request is signed by unique token
-  * Result contains: output, return and time data
-  * Handle eval errors
+  * Every eval request is signed by unique SHA-256 hash
+  * Result contains: `output`, `return` and `time` data
+  * Errors & exception occurred during PHP code execution will be handled
   * Add any vars to eval short access
   * Protects file system access by “open_basedir” PHP setting
 * PSR-3 logger implementation
