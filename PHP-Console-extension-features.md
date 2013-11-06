@@ -29,6 +29,9 @@ There is a features list of Google Chrome extension [PHP Console](https://chrome
 ## Handle erros & exceptions
 ![Screenshot](http://php-console.com/res/screenshot/errors_1280.png)
 
+## Execute PHP code remotely
+![Screenshot](http://php-console.com/res/screenshot/eval_terminal_1280.png)
+
 ## Handle JavaScript errors
 ![Screenshot](http://php-console.com/res/screenshot/javascript_errors_1280.png)
 
@@ -40,6 +43,3 @@ There is a features list of Google Chrome extension [PHP Console](https://chrome
 
 ## Protect access by password
 ![Screenshot](http://php-console.com/res/screenshot/auth_640.png)
-
-## Execute PHP code remotely
-![Screenshot](http://php-console.com/res/screenshot/eval_terminal_1280.png)
