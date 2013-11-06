@@ -28,4 +28,4 @@ Try new features on a [live demo page](php-console.com/instance/examples). You w
 
 ### Cheers!
 
-[Views statistics](http://goo.gl/rrZghu)
+![Views statistics](http://goo.gl/rrZghu)
