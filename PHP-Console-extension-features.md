@@ -1,4 +1,4 @@
-There is a features list of Google Chrome extension [PHP Console](https://chrome.google.com/webstore/detail/php-console/nfhmhhlpfleoednkpnnnkolmclajemef):
+There is a features list of Google Chrome extension [PHP Console](https://chrome.google.com/webstore/detail/php-console/nfhmhhlpfleoednkpnnnkolmclajemef).
 
 * No icons on Toolbar, only in Address bar(when enabled on server)
 * Configure by clicking on icon in Address bar
