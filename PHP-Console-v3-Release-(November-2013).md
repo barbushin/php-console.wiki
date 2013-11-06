@@ -26,5 +26,5 @@ Try new features on a [live demo page](php-console.com/instance/examples). You w
 * If you have any problems with migration to new version, please [report feedback](https://github.com/barbushin/php-console/wiki/How-to-report-bug-or-feature).
 * If you like new PHP Console version, please [rate it](https://chrome.google.com/webstore/detail/php-console/nfhmhhlpfleoednkpnnnkolmclajemef/reviews) on Google WebStore.
 
-Thank you!
+**Thank you!**
 
