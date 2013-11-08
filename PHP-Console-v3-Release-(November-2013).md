@@ -14,8 +14,8 @@ Since 2 long years of intensive development Google Chrome extension [PHP Console
 ### Overview
 
 * Try new features on a [live demo](php-console.com/instance/examples) page. You will enjoy it :)
-* PHP Console extension full [features list and screenshots](https://github.com/barbushin/php-console/wiki/PHP-Console-extension-features).
-* PHP Console server library full [features list](https://github.com/barbushin/php-console/wiki/PHP-Console-server-features).
+* New PHP Console extension full [features list and screenshots](https://github.com/barbushin/php-console/wiki/PHP-Console-extension-features).
+* New PHP Console server library full [features list](https://github.com/barbushin/php-console/wiki/PHP-Console-server-features).
 
 ### Migration
 
