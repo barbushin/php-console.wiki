@@ -8,8 +8,9 @@ Since 2 long years of intensive development... Google Chrome extension [PHP Cons
 * Group console logs by request.
 * Jump to error file:line in your text editor.
 * New communication protocol.
-* Copy error to clipboard.
-* New [server library](https://github.com/barbushin/php-console/#php-console-server-library).
+* Copy error/debug data to clipboard.
+* Options now available by click on icon in address bar.
+* New [server library](https://github.com/barbushin/php-console/#php-console-server-library) with [old version adapter](https://github.com/barbushin/php-console#easy-migrate-from-phpconsole-v1x-to-v3x).
 
 ### Overview
 
