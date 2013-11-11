@@ -13,6 +13,8 @@ Since 2 long years of intensive development... Google Chrome extension [PHP Cons
 
 ### Overview
 
+[![Presentation video](http://i.imgur.com/Tpozztn.png)](http://www.youtube.com/watch?v=_4kG-Zrs2Io#t=53)
+
 * Try new features on a [live demo](http://php-console.com/instance/examples) page. You will enjoy it :)
 * New PHP Console extension full [features list and screenshots](https://github.com/barbushin/php-console/wiki/PHP-Console-extension-features).
 * New PHP Console server library full [features list](https://github.com/barbushin/php-console/wiki/PHP-Console-server-features).
