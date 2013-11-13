@@ -1,4 +1,4 @@
-Since 2 long years of intensive development... Google Chrome extension [PHP Console](https://chrome.google.com/webstore/detail/php-console/nfhmhhlpfleoednkpnnnkolmclajemef), was updated to new fantastic version 3.0
+Since 2 long years of intensive development... Google Chrome extension [PHP Console](https://chrome.google.com/webstore/detail/php-console/nfhmhhlpfleoednkpnnnkolmclajemef) was updated to new fantastic version 3.0
 
 ### New features
 
