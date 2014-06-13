@@ -39,7 +39,7 @@ To let it works you will need to register new protocol handler in your OS, that 
 	    var file = decodeURIComponent(match[1]).replace(/\+/g, ' ');
 	    var command = editor.replace(/%line%/g, match[2]).replace(/%file%/g, file);
 	    var shell = new ActiveXObject("WScript.Shell");
-	    shell.Exec(command.replace(/\\/g, '\\\\'));
+	    shell.Run(command.replace(/\\/g, '\\\\'), 4);
 	}
 
 **2. Edit `run-editor.js` with actual path & arguments to your editor.**
