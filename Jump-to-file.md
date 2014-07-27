@@ -151,5 +151,5 @@ If your OS is configured properly and [test](http://php-console.com/instance/exa
 * If you can help to optimize this instructions, or add something, please [report issue](https://github.com/barbushin/php-console/issues/new).
 
 ***
-*This article is 99% based on Jan Dolecek's post http://pla.nette.org/en/how-open-files-in-ide-from-debugger
-Thank you, Jan, for your post!*
+*This article is 99% based on Jan Dolecek's http://pla.nette.org/en/how-open-files-in-ide-from-debugger translation of Štěpán Svoboda's post 
+Thank you, Jan and Štěpán!*
