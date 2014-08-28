@@ -134,6 +134,8 @@ If you use **TextMate** editor, or another supporting special URL, just configur
 	// MacVim
 	Debug::$editor = 'mvim://open/?url=file://%file&line=%line';
 
+And there is instruction for SubLime https://gist.github.com/barbushin/887f8c44c8cdf6c679e1 (thanks to @joseadrian).
+
 # Test
 
 To test if your OS was configured properly use this shared [test util](http://php-console.com/instance/examples/#test_jump_to_file).
