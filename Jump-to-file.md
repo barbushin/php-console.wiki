@@ -65,11 +65,11 @@ To make it works you will need to register new protocol handler in your OS, that
 ## Linux
 
 **1. Create run-editor.sh - protocol "editor://" handler in form of a bash script.**
-Create file `/bin/run-editor.sh`
-	touch ~/bin/run-editor.sh
+Create file `touch ~/bin/run-editor.sh`
 make it executable
-	chmod +x ~/bin/run-editor.sh
+	`chmod +x ~/bin/run-editor.sh`
 and insert following code:
+
 	#!/bin/bash
 
 	url="$1"
