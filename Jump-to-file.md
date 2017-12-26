@@ -4,7 +4,7 @@ There is a feature in PHP Console called <strong>Jump to File</strong>. It allow
 
 ![Error notification with clickable source](http://php-console.com/res/jump_to_file.png)
 
-To make it works you will need to register new protocol handler in your OS, that will bind links like `editor://open/?file=%file&line=%line` to execute editor command line like `"C:\Program Files\PhpStorm\PhpStorm.exe" --line "%line%" "%file%"`.
+To make it work you will need to register new protocol handler in your OS, that will bind links like `editor://open/?file=%file&line=%line` to execute editor command line like `"C:\Program Files\PhpStorm\PhpStorm.exe" --line "%line%" "%file%"`.
 
 # Configure OS
 
