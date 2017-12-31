@@ -13,7 +13,7 @@ There is a features list of Google Chrome extension [PHP Console](https://chrome
 * JavaScript errors messages in Notification popups(see options)
   * Ignore repeated errors
   * Ignore Google Chrome extensions internal errors
-  * Does not overrides user-defined JavaScript errors handlers
+  * Does not override user-defined JavaScript errors handlers
 * Protect access by password
 * Execute PHP code remotely
 * Strip files base path
